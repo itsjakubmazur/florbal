@@ -2,7 +2,9 @@
 // Nově: StationView (stanoviště, hůl, míček), metronom na hodinách audia, hlas podle callMode, velký povel uprostřed,
 // pauza klepnutím kamkoli, wake lock po dobu tréninku, flag busy (během tréninku žádná aktualizace appky).
 // Během tréninku nejsou na obrazovce žádné drobné ovládací prvky – celá plocha je jedno tlačítko „pauza“.
-import { h, btn, icon } from '../ui/dom.js';
+import { h, btn, icon, escapeHtml } from '../ui/dom.js';
+import { termsIn } from '../domain/glossary.js';
+import { termChips } from './glossary.js';
 import { createStationView } from '../ui/StationView.js';
 import { CONE_COLORS } from '../ui/tokens.js';
 import { say, sayGroup, stopVoice, voiceBusy, sfx, unlockAudio, preloadVoices, registerTexts, getVoiceMode } from '../core/audio.js';
@@ -11,7 +13,7 @@ import { enableWakeLock, disableWakeLock } from '../core/wakelock.js';
 import { setBusy } from '../core/pwa.js';
 import { TIME_SCALE, FAST } from '../core/env.js';
 import { REST_SEC, PREVIEW_SEC, drillKind, isWeak } from '../domain/trainer.js';
-import { getStation, stationFor, coneOf, stepCone } from '../domain/stations.js';
+import { getStation, stationFor, coneOf, stepCone, isInPlace } from '../domain/stations.js';
 
 const PHASE_LABEL = { preview: 'Ukázka', countdown: 'Připrav se', play: 'Hraj', rest: 'Odpočinek' };
 
@@ -81,11 +83,15 @@ export default function player({ profile, workout, settings: s = {} }, { go, onB
   function mountStation(d) {
     if (sv) sv.destroy();
     st = stationFor(getStation(d.setupId) || workout.station, grip);
-    sv = createStationView({ station: st, grip, ball: drillKind(d) === 'ball', pattern: pattern(d) || [] });
+    const closeUp = drillKind(d) !== 'stretch' && isInPlace(pattern(d)) && d.callMode !== 'náhodná reakce';
+    sv = createStationView({ station: st, grip, ball: drillKind(d) === 'ball', pattern: pattern(d) || [], closeUp });
     stage.replaceChildren(sv.el);
     if (drillKind(d) === 'stretch') sv.setPlayerVisible(true);
-    // rozcvička a protažení: kužely, které cvik nepoužívá, se nekreslí (u protažení žádné)
-    if (drillKind(d) !== 'ball') sv.showCones((pattern(d) || []).map(stepCone).filter(Boolean), { rest: 0 });
+    // rozcvička a protažení: kužely, které cvik nepoužívá, se nekreslí (u protažení žádné);
+    // cviky s míčkem: nepoužité kužely stojí dál na zemi, ale jen tlumeně, ať nesvádějí
+    const used = (pattern(d) || []).map(stepCone).filter(Boolean);
+    if (drillKind(d) !== 'ball') sv.showCones(used, { rest: 0 });
+    else if (!closeUp && used.length && d.callMode !== 'náhodná reakce' && !d.freeform) sv.showCones(used, { rest: 0.3 });
   }
 
   // povel: kužel (piktogram s číslem), barva (piktogram bez čísla), forhend (kruh F) / bekhend (čtverec B), domeček (H)
@@ -297,6 +303,13 @@ export default function player({ profile, workout, settings: s = {} }, { go, onB
     const stop = btn(`${icon('stop')}Konec`, 'btn', () => finish(true), { test: 'stop' });
     row.append(resume, skip, stop);
     overlay.append(row);
+    // pauza = čas se zeptat: slova z tohoto cviku ve slovníčku
+    const d = drill();
+    if (d) {
+      const chips = termChips(termsIn(d.voiceIntro, ...(d.coachingPoints || [])), grip);
+      chips.style.justifyContent = 'center';
+      overlay.append(h('div', 'player-task', escapeHtml(d.voiceIntro)), chips);
+    }
     overlay.addEventListener('click', (e) => e.stopPropagation());
     overlay.addEventListener('pointerdown', (e) => e.stopPropagation());
     el.appendChild(overlay);

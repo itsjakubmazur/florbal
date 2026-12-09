@@ -24,6 +24,7 @@ import { tricksScreen, trickScreen } from './screens/tricks.js';
 import { skillTestsScreen, skillTestScreen } from './screens/skilltests.js';
 import cardsScreen from './screens/cards.js';
 import { matchScreen } from './screens/quick.js';
+import { glossaryScreen } from './screens/glossary.js';
 
 // D-pad vrstva (src/core/focus.js) zůstává pro budoucí TV režim; ve v1 se initFocus() nevolá.
 applyTheme();
@@ -55,6 +56,7 @@ register('skilltests', skillTestsScreen);
 register('skilltest', skillTestScreen);
 register('cards', cardsScreen);
 register('match', matchScreen);
+register('glossary', glossaryScreen);
 
 installAudioUnlock();
 if (FAST) window.__florbalTest = { simulateUpdate: _simulateUpdate, isBusy }; // jen pro Playwright testy (?fast=1)

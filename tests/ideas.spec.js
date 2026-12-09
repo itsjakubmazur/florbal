@@ -219,7 +219,7 @@ test('gen-voices --list: tabulka klíč–text pro všechny hlášky, --only fil
   const r = gen(['--list']);
   expect(r.status, r.stderr).toBe(0);
   const rows = r.stdout.trim().split('\n').map((l) => l.split('\t'));
-  expect(rows.length).toBe(370);
+  expect(rows.length).toBe(371);
   expect(rows.filter((x) => x.length !== 2 || !x[0] || !x[1].trim() || /undefined|\n/.test(x[1])), 'řádky bez textu').toEqual([]);
   expect(new Set(rows.map((x) => x[0])).size).toBe(rows.length);
   const mp3 = new Set(fs.readdirSync(dir).filter((f) => f.endsWith('.mp3')).map((f) => f.replace(/\.mp3$/, '')));

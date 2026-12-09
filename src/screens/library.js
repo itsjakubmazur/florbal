@@ -2,7 +2,7 @@
 import { h, btn, icon, header, escapeHtml } from '../ui/dom.js';
 import { createStationView } from '../ui/StationView.js';
 import { getProfile, SKILL_LEVELS } from '../domain/profiles.js';
-import { allStations, stationFor, getStation, stationsFor } from '../domain/stations.js';
+import { allStations, stationFor, getStation, stationsFor, isInPlace } from '../domain/stations.js';
 import { allDrills, singleDrillWorkout, drillKind, CALL_LABELS } from '../domain/trainer.js';
 import { settings } from '../storage/index.js';
 
@@ -55,7 +55,7 @@ export function drillsScreen({ profileId }, { go, back }) {
         const st = stationFor(getStation(d.setupId), p.grip);
         const c = btn('', `card drill-card${hard ? ' hard' : ''}`, () => go('player', { profile: p, workout: singleDrillWorkout(d), settings: s }), { test: `drill-${d.id}` });
         const pic = h('div', 'drill-thumb');
-        const sv = createStationView({ station: st, grip: p.grip, pattern: d.pattern, compact: true });
+        const sv = createStationView({ station: st, grip: p.grip, pattern: d.pattern, compact: true, closeUp: isInPlace(d.pattern) && d.callMode !== 'náhodná reakce' });
         sv.setPlayerVisible(false);
         pic.append(sv.el);
         const t = h('div', '');

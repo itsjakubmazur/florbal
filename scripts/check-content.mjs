@@ -16,7 +16,7 @@ const CALL_MODES = ['zóna', 'směr', 'barva', 'náhodná reakce', 'žádný'];
 const NOISE = ['tichý', 'střední', 'hlasitý'];
 const CONF = ['ověřené', 'odvozené', 'vlastní'];
 const KINDS = ['ball', 'nobal', 'stretch'];
-const REL = ['fh', 'bh', 'front', 'back', 'between', 'home'];
+const REL = ['fh', 'bh', 'front', 'back', 'between', 'fh-toe', 'bh-toe', 'bh-heel', 'home'];
 const RELIABILITY = ['ověřené', 'inspirace', 'odvozené'];
 
 const isStr = (v) => typeof v === 'string' && v.trim().length > 0;

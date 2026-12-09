@@ -126,6 +126,7 @@ async function tour(page, check) {
     await page.goto('./?fast=1'); await page.locator('[data-test="profile-card"]').first().click(); await T(page, 'home').waitFor();
   };
   await fromHome('tile-drills', 'drills');
+  await fromHome('tile-glossary', 'glossary', async () => { await T(page, 'term-zorro').waitFor(); await check('glossary (kartičky)'); });
   await fromHome('tile-stations', 'stations', async () => {
     await T(page, 'station-zigzag').click(); await T(page, 'setup').waitFor(); await check('setup (návod)');
   });
@@ -138,7 +139,11 @@ async function tour(page, check) {
   });
   await fromHome('tile-arena', 'arena', async () => {
     await T(page, 'arena-tricks').click(); await T(page, 'tricks').waitFor(); await check('tricks');
-    await T(page, 'trick-kolotoc').click(); await T(page, 'trick').waitFor(); await check('trick');
+    await T(page, 'trick-kolotoc').click(); await T(page, 'trick').waitFor(); await T(page, 'step-voice').waitFor(); await check('trick');
+    await T(page, 'back').click(); await T(page, 'tricks').waitFor();
+    await T(page, 'trick-zorro').click(); await T(page, 'trick-view').waitFor(); await check('trick (Zorro, zamčený, pohled zezadu)');
+    await T(page, 'chip-forhend').click(); await T(page, 'term-overlay').waitFor(); await check('term-overlay');
+    await T(page, 'term-ok').click();
     await T(page, 'back').click(); await T(page, 'back').click(); await T(page, 'arena').waitFor();
     await T(page, 'arena-tests').click(); await T(page, 'skilltests').waitFor(); await check('skilltests');
     await T(page, 'test-test-drag-20').click(); await T(page, 'skilltest').waitFor(); await check('skilltest');
@@ -496,7 +501,7 @@ async function installSW(page) {
 
 test('offline: po první návštěvě naběhne bez sítě, všechny hlasové MP3 jsou v precache a trénink mluví z cache', async ({ page, context }) => {
   test.setTimeout(150_000);
-  expect(VOICE_FILES.length).toBe(370); // fráze, cviky, návody stanovišť (i zrcadlené), triky, výzvy, testy
+  expect(VOICE_FILES.length).toBe(371); // fráze, cviky, návody stanovišť (i zrcadlené), triky, výzvy, testy
   await page.addInitScript(AUDIO_SPY);
   const errors = watchErrors(page);
   await installSW(page);

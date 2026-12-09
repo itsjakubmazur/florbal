@@ -5,7 +5,7 @@
 // z úderů metronomu (moveTo s délkou přechodu), takže je svázaná s časem audia.
 // Barvy jen přes CSS proměnné (tokens.js).
 import { CONE_COLORS } from './tokens.js';
-import { sideSign, targetPoint, isRelative, parseAround, coneOf } from '../domain/stations.js';
+import { sideSign, targetPoint as stationTarget, isRelative, parseAround, coneOf } from '../domain/stations.js';
 
 const S = 100; // 1 m = 100 jednotek SVG
 const NS = 'http://www.w3.org/2000/svg';
@@ -25,14 +25,20 @@ const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
  * @param {'left'|'right'} o.grip
  * @param {boolean} [o.ball=true] kreslit míček (cviky bez míčku false)
  * @param {object[]} [o.pattern] kroky cviku (pro vodicí oblouky a čáry)
+ * @param {boolean} [o.closeUp] pohled zblízka: jen hráč, boty a míček kolem nich, žádné kužely (cviky na místě)
  */
-export function createStationView({ station, grip = 'right', ball = true, pattern = [], compact = false }) {
+export function createStationView({ station, grip = 'right', ball = true, pattern = [], compact = false, closeUp = false }) {
   const s = sideSign(grip);
+  // Zblízka: míček kolem bot (forhendová a bekhendová strana, před botami, za patou, mezi nohama).
+  // Na mapě stanoviště by míček na forhendu ležel skoro na kuželu, i když kužely v cviku vůbec nejsou.
+  const CLOSE = { fh: { x: s * 0.44, y: 0.36 }, bh: { x: -s * 0.44, y: 0.36 }, front: { x: 0, y: 0.6 }, back: { x: s * 0.3, y: -0.12 }, 'bh-heel': { x: -s * 0.3, y: -0.12 }, 'fh-toe': { x: s * 0.16, y: 0.48 }, 'bh-toe': { x: -s * 0.16, y: 0.48 }, between: { x: 0, y: 0.14 }, home: { x: 0, y: 0.5 } };
+  const targetPoint = (at, st, sg) => (closeUp && (isRelative(at) || at === 'home') ? CLOSE[at] : stationTarget(at, st, sg));
+  if (closeUp) station = { ...station, cones: [] };
   // levák = zrcadlový obraz praváka: i směr objíždění kuželu se zrcadlí
   const dirOf = (d) => (s < 0 ? (d === 'cw' ? 'ccw' : 'cw') : d);
-  const xs = [...station.cones.map((c) => c.x), station.home.x, -0.9, 0.9];
-  const ys = [...station.cones.map((c) => c.y), station.home.y - 0.45, 0.9];
-  const pad = 0.45;
+  const xs = closeUp ? [-0.95, 0.95] : [...station.cones.map((c) => c.x), station.home.x, -0.9, 0.9];
+  const ys = closeUp ? [-0.42, 0.85] : [...station.cones.map((c) => c.y), station.home.y - 0.45, 0.9];
+  const pad = closeUp ? 0.12 : 0.45;
   const minX = Math.min(...xs) - pad; const maxX = Math.max(...xs) + pad;
   const minY = Math.min(...ys) - pad; const maxY = Math.max(...ys) + pad;
   const svg = el('svg', { viewBox: `${X(minX)} ${Y(maxY)} ${X(maxX - minX)} ${(maxY - minY) * S}`, preserveAspectRatio: 'xMidYMid meet', role: 'img', 'aria-label': `Stanoviště ${station.name}` });
@@ -48,8 +54,10 @@ export function createStationView({ station, grip = 'right', ball = true, patter
 
   // vodicí čáry a oblouky patternu
   const guides = el('g', { fill: 'none', stroke: 'var(--text-2)', 'stroke-width': 4, 'stroke-dasharray': '10 12', 'stroke-linecap': 'round', opacity: 0.45 }, svg);
-  let prev = targetPoint('home', station, s);
-  for (const st of pattern || []) {
+  let prev = closeUp && pattern && pattern.length ? targetPoint(pattern[0].at, station, s) : targetPoint('home', station, s);
+  // zblízka se dráha míčku uzavře do smyčky (cvik se opakuje dokola), bez čáry z domečku
+  const guideSteps = closeUp && pattern && pattern.length > 1 ? [...pattern.slice(1), pattern[0]] : pattern || [];
+  for (const st of guideSteps) {
     const n = parseAround(st.at);
     if (n) {
       const c = coneOf(station, n);
@@ -62,15 +70,29 @@ export function createStationView({ station, grip = 'right', ball = true, patter
         el('path', { d: `M${X(p0.x)} ${Y(p0.y)} A${r * S} ${r * S} 0 0 ${sweep} ${X(p1.x)} ${Y(p1.y)}` }, guides);
         prev = p1;
       }
-    } else if (!isRelative(st.at)) {
+    } else if (closeUp || !isRelative(st.at)) {
       const t = targetPoint(st.at, station, s);
       el('line', { x1: X(prev.x), y1: Y(prev.y), x2: X(t.x), y2: Y(t.y) }, guides);
       prev = t;
     }
   }
 
+  // zblízka: strany F a B popsané přímo na podlaze, boty místo domečku
+  if (closeUp) {
+    const lab = el('g', { style: 'font-family:var(--font);font-weight:600', 'font-size': 13 }, svg);
+    for (const [side, face] of [[s, 'fh'], [-s, 'bh']]) {
+      const g = el('g', { transform: `translate(${X(side * 0.76)} ${Y(0.84)})` }, lab);
+      if (face === 'fh') el('circle', { r: 12, fill: 'var(--fh)' }, g); else el('rect', { x: -11, y: -11, width: 22, height: 22, rx: 4, fill: 'var(--bh)' }, g);
+      const t1 = el('text', { 'text-anchor': 'middle', 'dominant-baseline': 'central', y: 1, 'font-size': 14, fill: face === 'fh' ? 'var(--fh-ink)' : 'var(--bh-ink)' }, g); t1.textContent = face === 'fh' ? 'F' : 'B';
+      if (!compact) { const t2 = el('text', { 'text-anchor': 'middle', y: 28, fill: 'var(--text-2)' }, g); t2.textContent = face === 'fh' ? 'forhend' : 'bekhend'; }
+    }
+    // boty shora (špičky k tabletu)
+    for (const dx of [-0.14, 0.14]) el('ellipse', { cx: X(dx), cy: Y(0.17), rx: 6, ry: 13, fill: 'var(--text-2)', opacity: 0.85 }, svg);
+  }
+
   // domeček (výchozí místo hráče)
   const home = el('g', { transform: `translate(${X(station.home.x)} ${Y(station.home.y)})` }, svg);
+  if (closeUp) home.style.display = 'none';
   el('rect', { x: -36, y: -36, width: 72, height: 72, rx: 14, fill: 'none', stroke: 'var(--text-2)', 'stroke-opacity': 0.7, 'stroke-width': 4, 'stroke-dasharray': '12 9' }, home);
 
   // kužely: pohled shora = podstava + menší vrchol, velké číslo; hlášený kužel dostane bílý prstenec
@@ -110,12 +132,14 @@ export function createStationView({ station, grip = 'right', ball = true, patter
   const badgeR = el('rect', { x: -21, y: -21, width: 42, height: 42, rx: 7, fill: 'var(--bh)' }, badge); // bekhend = čtverec
   const badgeT = el('text', { 'text-anchor': 'middle', 'dominant-baseline': 'central', y: 1, style: font, 'font-size': 30, fill: 'var(--fh-ink)' }, badge);
   if (!ball) { ballG.style.display = 'none'; badge.style.display = 'none'; }
-  if (compact) badge.style.display = 'none';
+  if (compact || closeUp) badge.style.display = 'none';
 
   // ---- stav a kreslení ----
   const st = { ball: targetPoint('home', station, s), face: 'fh', relative: true, player: { x: station.home.x, y: station.home.y } };
   let anim = 0;
-  const playerFor = (b, relative) => (relative ? { x: station.home.x, y: station.home.y } : { x: b.x - s * 0.26, y: b.y - 0.34 });
+  const HOME_P = closeUp ? { x: 0, y: -0.08 } : { x: station.home.x, y: station.home.y };
+  st.player = { ...HOME_P };
+  const playerFor = (b, relative) => (relative ? { ...HOME_P } : { x: b.x - s * 0.26, y: b.y - 0.34 });
 
   // Štítek F/B nesmí zakrýt číslo kuželu ani hráče: z několika míst kolem míčku vezme první volné,
   // a dokud je dosavadní místo volné, drží se ho (žádné poskakování během animace).
@@ -140,7 +164,7 @@ export function createStationView({ station, grip = 'right', ball = true, patter
 
   function draw(b, p, face) {
     ballG.setAttribute('transform', `translate(${X(b.x)} ${Y(b.y)})`);
-    player.setAttribute('transform', `translate(${X(p.x)} ${Y(p.y)})`);
+    player.setAttribute('transform', `translate(${X(p.x)} ${Y(p.y)})${closeUp ? ' scale(.72)' : ''}`);
     // čepel: forhend = čepel na forhendové straně míčku, konkávní stranou k míčku; bekhend = na druhé straně, konvexní stranou k míčku.
     // Konkávní strana míří vždy k −s (u praváka doleva) – orientace čepele je daná držením hole.
     const side = face === 'fh' ? s : -s;
@@ -248,7 +272,7 @@ export function createStationView({ station, grip = 'right', ball = true, patter
     setPlayerVisible(v) { [player, shaft, blade, ballG, badge].forEach((n) => { n.style.display = v ? '' : 'none'; }); if (v && !ball) { ballG.style.display = 'none'; badge.style.display = 'none'; } },
     reset() {
       cancelAnimationFrame(anim);
-      st.ball = targetPoint('home', station, s); st.player = { x: station.home.x, y: station.home.y }; st.face = 'fh';
+      st.ball = targetPoint('home', station, s); st.player = { ...HOME_P }; st.face = 'fh';
       draw(st.ball, st.player, st.face); arrow.setAttribute('opacity', 0); api.highlight([]);
     },
     destroy() { cancelAnimationFrame(anim); },

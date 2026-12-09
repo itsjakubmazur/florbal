@@ -31,7 +31,7 @@ export default function arena({ profileId }, { go, back }) {
     const nOwned = Object.keys(ownedCards(p)).length;
     grid.append(
       board,
-      tile('star', 'Frajeřinky', `${prog.doneTricks.size} z ${allTricks().length} triků`, () => go('tricks', { profileId: p.id }), 'arena-tricks'),
+      tile('star', 'Triky', `${prog.doneTricks.size} z ${allTricks().length} triků`, () => go('tricks', { profileId: p.id }), 'arena-tricks'),
       tile('timer', 'Testy dovedností', 'Rekordy a graf zlepšení', () => go('skilltests', { profileId: p.id }), 'arena-tests'),
       tile('trophy', 'Zápas', 'Sám proti rekordu nebo táta vs. syn', () => go('match', { profileId: p.id }), 'arena-match'),
       tile('cards', 'Karty', `${nOwned} z ${allCards().length} v albu`, () => go('cards', { profileId: p.id }), 'arena-cards'),

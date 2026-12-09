@@ -41,7 +41,7 @@
       {
         "id": "kolotoc-2",
         "name": "Oblouk dozadu",
-        "howTo": "Táhni míček špičkou obloukem z boku za sebe a zase dopředu.",
+        "howTo": "Táhni míček špičkou čepele obloukem z boku za sebe a zase dopředu.",
         "criterion": "5 oblouků v řadě bez ztráty míčku.",
         "voice": "Teď oblouk. Z boku dozadu a zase dopředu.",
         "animation": [
@@ -131,7 +131,8 @@
         "reliability": "inspirace"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Míček jezdí po zemi u špičky čepele velkým obloukem kolem tebe, jako kolotoč. Základ pro otočky a pro Zorro."
   },
   {
     "setupId": "spot",
@@ -167,7 +168,16 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.08,
+            "roll": 90
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.08,
+            "roll": 90
           }
         ]
       },
@@ -181,12 +191,23 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           }
         ]
       },
@@ -200,12 +221,23 @@
           {
             "at": "fh",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.08,
+            "roll": 90
           },
           {
             "at": "bh",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.08,
+            "roll": 90
+          },
+          {
+            "at": "fh",
+            "blade": "fh",
+            "air": true,
+            "h": 0.08,
+            "roll": 90
           }
         ]
       },
@@ -219,7 +251,16 @@
           {
             "at": "front",
             "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.08,
+            "roll": 90
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.08,
+            "roll": 90
           }
         ]
       }
@@ -241,7 +282,8 @@
         "reliability": "ověřené"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Míček leží na čepeli a nespadne. Čepel je pod míčkem jako talíř. Bez toho nejde žádný trik ve vzduchu."
   },
   {
     "setupId": "spot",
@@ -288,18 +330,31 @@
       {
         "id": "nabrani-2",
         "name": "Vyhoupni ho",
-        "howTo": "Přitáhni míček a nakloň čepel, ať se míček vyhoupne na čepel. Hned ho pusť dolů.",
+        "howTo": "Polož čepel shora na míček. Rychle ji stáhni k sobě a hned ji podsuň pod míček. Míček vyskočí na čepel. Hned ho zase pusť dolů.",
         "criterion": "5 z 10 pokusů je míček aspoň chvilku na čepeli.",
-        "voice": "Přitáhni a nakloň čepel. Míček vyskočí na čepel!",
+        "voice": "Čepel shora na míček, rychle k sobě a podsunout. Hop, a je na čepeli!",
         "animation": [
           {
             "at": "front",
-            "blade": "fh"
+            "blade": "fh",
+            "roll": -90
           },
           {
-            "at": "back",
+            "at": "front",
             "blade": "fh",
-            "air": true
+            "roll": -20
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.12,
+            "roll": 90
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "roll": 90
           }
         ]
       },
@@ -312,17 +367,27 @@
         "animation": [
           {
             "at": "front",
-            "blade": "fh"
+            "blade": "fh",
+            "roll": -90
           },
           {
-            "at": "back",
+            "at": "front",
             "blade": "fh",
-            "air": true
+            "roll": -20
           },
           {
-            "at": "back",
+            "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.12,
+            "roll": 90
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.12,
+            "roll": 90
           }
         ]
       },
@@ -335,16 +400,27 @@
         "animation": [
           {
             "at": "front",
-            "blade": "fh"
+            "blade": "fh",
+            "roll": -90
           },
           {
             "at": "front",
-            "blade": "fh"
+            "blade": "fh",
+            "roll": -20
           },
           {
-            "at": "back",
+            "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.12,
+            "roll": 90
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.12,
+            "roll": 90
           }
         ]
       }
@@ -366,7 +442,8 @@
         "reliability": "ověřené"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Míček ležící na zemi dostaneš holí nahoru na čepel, bez rukou. Tak začíná Zorro i žonglování."
   },
   {
     "setupId": "line",
@@ -497,7 +574,8 @@
         "reliability": "ověřené"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Jako číšník s tácem: míček leží na čepeli a ty s ním chodíš."
   },
   {
     "setupId": "spot",
@@ -533,11 +611,18 @@
         "animation": [
           {
             "at": "front",
-            "blade": "fh"
+            "blade": "fh",
+            "roll": 0
           },
           {
             "at": "front",
-            "blade": "bh"
+            "blade": "bh",
+            "roll": 180
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "roll": 0
           }
         ]
       },
@@ -551,12 +636,23 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.12,
+            "roll": 50
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.1,
+            "roll": 90
           }
         ]
       },
@@ -570,17 +666,51 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
-          },
-          {
-            "at": "front",
-            "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.2,
+            "roll": -30
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.12,
+            "roll": -150
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.1,
+            "roll": -270
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.12,
+            "roll": -150
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.2,
+            "roll": -30
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.1,
+            "roll": 90
           }
         ]
       },
@@ -594,27 +724,51 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
-          },
-          {
-            "at": "front",
-            "blade": "bh",
-            "air": true
-          },
-          {
-            "at": "front",
-            "blade": "fh",
-            "air": true
-          },
-          {
-            "at": "front",
-            "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.2,
+            "roll": -30
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.12,
+            "roll": -150
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.1,
+            "roll": -270
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.12,
+            "roll": -150
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.2,
+            "roll": -30
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.1,
+            "roll": 90
           }
         ]
       }
@@ -631,7 +785,8 @@
         "reliability": "inspirace"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Míček leží na čepeli a ty otočíš hůl o půl otáčky, jako když točíš zmrzlinu. Čepel oběhne míček a chytí ho druhou stranou. To je srdce Zorra."
   },
   {
     "setupId": "spot",
@@ -660,137 +815,226 @@
     "steps": [
       {
         "id": "zorro-1",
-        "name": "Oblouk po zemi",
-        "howTo": "Táhni míček po zemi obloukem z forhendu na bekhend. Míček je pořád v kapse čepele.",
-        "criterion": "5× v řadě.",
-        "voice": "Oblouk po zemi z forhendu na bekhend. Míček drž v kapse čepele.",
+        "name": "Míček do kapsy",
+        "howTo": "Naber míček na forhend a podrž ho kousek nad zemí vedle forhendové boty. Míček leží v kapse, v prohlubni na forhendové straně čepele.",
+        "criterion": "5 z 5: míček vydrží v kapse 2 vteřiny.",
+        "voice": "Naber míček na forhend a chvilku ho podrž v kapse čepele.",
         "animation": [
           {
             "at": "fh",
-            "blade": "fh"
+            "blade": "fh",
+            "roll": -90
           },
           {
-            "at": "front",
-            "blade": "fh"
+            "at": "fh",
+            "blade": "fh",
+            "roll": -20
           },
           {
-            "at": "bh",
-            "blade": "bh"
+            "at": "fh",
+            "blade": "fh",
+            "air": true,
+            "h": 0.1,
+            "roll": 60
+          },
+          {
+            "at": "fh",
+            "blade": "fh",
+            "air": true,
+            "h": 0.1,
+            "roll": 60
           }
         ]
       },
       {
         "id": "zorro-2",
-        "name": "Chyť na bekhendu",
-        "howTo": "Na konci oblouku otoč horní ruku a chyť míček do čepele na bekhendu.",
-        "criterion": "5 z 10 pokusů.",
-        "voice": "Na konci otoč horní ruku a chyť míček na bekhendu.",
+        "name": "Oblouk ve vzduchu",
+        "howTo": "S míčkem v kapse přenes čepel nízkým obloukem před sebe doprostřed a zase zpátky. Míček pořád leží na forhendu. Nad kolena nikdy.",
+        "criterion": "5× tam a zpátky bez pádu míčku.",
+        "voice": "Míček v kapse, nízký oblouk doprostřed a zpátky. Pořád pod koleny.",
         "animation": [
           {
             "at": "fh",
-            "blade": "fh"
+            "blade": "fh",
+            "air": true,
+            "h": 0.1,
+            "roll": 60
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.16,
+            "roll": 60
           },
           {
-            "at": "bh",
-            "blade": "bh",
-            "air": true
+            "at": "fh",
+            "blade": "fh",
+            "air": true,
+            "h": 0.1,
+            "roll": 60
           }
         ]
       },
       {
         "id": "zorro-3",
-        "name": "Zpátky na forhend",
-        "howTo": "Míček z bekhendu přenes obloukem zpátky na forhend. Bez spěchu.",
-        "criterion": "3× v řadě.",
-        "voice": "A zpátky na forhend. Pomalu, obloukem.",
+        "name": "Čepel kolem míčku",
+        "howTo": "Udělej oblouk doprostřed a tam rychle otoč horní rukou hůl, jako u točené zmrzliny. Čepel oběhne míček shora a chytí ho z druhé strany, na bekhend.",
+        "criterion": "3 z 10: míček skončí na bekhendu a nespadne.",
+        "voice": "Oblouk, a uprostřed rychle otočit, jako zmrzlina. Čepel oběhne míček a chytí ho bekhendem.",
         "animation": [
-          {
-            "at": "bh",
-            "blade": "bh",
-            "air": true
-          },
-          {
-            "at": "front",
-            "blade": "bh",
-            "air": true
-          },
           {
             "at": "fh",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": 60
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.2,
+            "roll": -60
+          },
+          {
+            "at": "bh",
+            "blade": "bh",
+            "air": true,
+            "h": 0.1,
+            "roll": -240
+          },
+          {
+            "at": "bh",
+            "blade": "bh",
+            "air": true,
+            "h": 0.1,
+            "roll": -240
           }
         ]
       },
       {
         "id": "zorro-4",
-        "name": "Tam a zpátky",
-        "howTo": "Plynule tam a zpátky. Točí se trup, ne jen ruce.",
-        "criterion": "3 výměny strany v řadě bez pádu.",
-        "voice": "Tam a zpátky. Točí se celé tělo!",
+        "name": "Zpátky na forhend",
+        "howTo": "Teď cesta zpátky: z bekhendu oblouk doprostřed, otočit, a čepel chytí míček zase na forhend.",
+        "criterion": "3 z 10.",
+        "voice": "A zpátky. Oblouk, otočit, a míček je zase na forhendu.",
         "animation": [
-          {
-            "at": "fh",
-            "blade": "fh",
-            "air": true
-          },
-          {
-            "at": "front",
-            "blade": "fh",
-            "air": true
-          },
           {
             "at": "bh",
             "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": -240
           },
           {
             "at": "front",
             "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.2,
+            "roll": -120
           },
           {
             "at": "fh",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": 60
+          },
+          {
+            "at": "fh",
+            "blade": "fh",
+            "air": true,
+            "h": 0.1,
+            "roll": 60
           }
         ]
       },
       {
         "id": "zorro-5",
+        "name": "Tam a zpátky",
+        "howTo": "Forhend, bekhend, forhend bez zastavení. Čepel s míčkem kreslí nízko u země písmeno Z. Točí se i ramena, hůl je pořád dole.",
+        "criterion": "3 výměny strany v řadě bez pádu.",
+        "voice": "Tam a zpátky, čepel kreslí nízko písmeno Z. Hůl dole, točí se ramena!",
+        "animation": [
+          {
+            "at": "fh",
+            "blade": "fh",
+            "air": true,
+            "h": 0.1,
+            "roll": 60
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.2,
+            "roll": -60
+          },
+          {
+            "at": "bh",
+            "blade": "bh",
+            "air": true,
+            "h": 0.1,
+            "roll": -240
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.2,
+            "roll": -120
+          },
+          {
+            "at": "fh",
+            "blade": "fh",
+            "air": true,
+            "h": 0.1,
+            "roll": 60
+          }
+        ]
+      },
+      {
+        "id": "zorro-6",
         "name": "Rychlé Zorro",
-        "howTo": "Zorro rychle a bez zastavení uprostřed.",
-        "criterion": "5 výměn strany za 5 s.",
+        "howTo": "Zorro rychle a bez zastavení. Pořád nízko, pod koleny.",
+        "criterion": "5 výměn strany za 5 vteřin.",
         "voice": "Teď rychleji, ale pořád nízko! Pět výměn za pět vteřin.",
         "animation": [
           {
             "at": "fh",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": 60
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.2,
+            "roll": -60
           },
           {
             "at": "bh",
             "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": -240
           },
           {
-            "at": "fh",
-            "blade": "fh",
-            "air": true
-          },
-          {
-            "at": "bh",
+            "at": "front",
             "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.2,
+            "roll": -120
           },
           {
             "at": "fh",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": 60
           }
         ]
       }
@@ -822,7 +1066,8 @@
         "reliability": "ověřené"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Zorro je hrdina z filmu, který mečem kreslí písmeno Z. Ty ho kreslíš čepelí s míčkem, ale nízko u země. Míček přeneseš z forhendu na bekhend a zpátky a čepel se přitom otočí kolem míčku. V zápase jen pod koleny."
   },
   {
     "setupId": "line",
@@ -878,7 +1123,7 @@
       {
         "id": "zstrelec-2",
         "name": "Zorro do krabice",
-        "howTo": "Zorro a z metru odhoď míček do krabice.",
+        "howTo": "Udělej Zorro a krátkým pohybem čepele pošli míček z metru do krabice. Čepel zůstává dole.",
         "criterion": "3 z 10 trefí krabici.",
         "voice": "Zorro a šup do krabice!",
         "animation": [
@@ -902,7 +1147,7 @@
       {
         "id": "zstrelec-3",
         "name": "Ze tří metrů",
-        "howTo": "Nájezd chůzí ze tří metrů, Zorro a odhoz do krabice.",
+        "howTo": "Jdi pomalu ze tří metrů ke krabici, udělej Zorro a krátkým pohybem čepele pošli míček nízko do krabice. Čepel zůstává dole.",
         "criterion": "3 z 10.",
         "voice": "Ze tří metrů. Nájezd, Zorro, gól!",
         "animation": [
@@ -974,7 +1219,8 @@
         "reliability": "inspirace"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Zorro v pohybu a na konci pošleš míček z čepele nízko do branky."
   },
   {
     "setupId": "spot",
@@ -1002,45 +1248,66 @@
     "steps": [
       {
         "id": "zbh-1",
-        "name": "Oblouk z bekhendu",
-        "howTo": "Táhni míček po zemi obloukem z bekhendu na forhend.",
+        "name": "Míček na bekhendu",
+        "howTo": "Naber míček na bekhend a podrž ho kousek nad zemí, na straně bekhendu.",
         "criterion": "5× v řadě.",
-        "voice": "Obráceně: oblouk z bekhendu na forhend.",
+        "voice": "Naber míček na bekhend a chvilku ho podrž.",
         "animation": [
           {
             "at": "bh",
-            "blade": "bh"
+            "blade": "bh",
+            "roll": 180
           },
           {
-            "at": "front",
-            "blade": "bh"
+            "at": "bh",
+            "blade": "bh",
+            "air": true,
+            "h": 0.1,
+            "roll": 120
           },
           {
-            "at": "fh",
-            "blade": "fh"
+            "at": "bh",
+            "blade": "bh",
+            "air": true,
+            "h": 0.1,
+            "roll": 120
           }
         ]
       },
       {
         "id": "zbh-2",
-        "name": "Nabrat na bekhendu",
-        "howTo": "Nabrat míček na bekhendu a přenést ho na forhend.",
+        "name": "Z bekhendu na forhend",
+        "howTo": "Z bekhendu oblouk doprostřed, otoč hůl a čepel chytí míček na forhend.",
         "criterion": "5 z 10.",
-        "voice": "Nabrat na bekhendu a přenést na forhend.",
+        "voice": "Z bekhendu oblouk, otočit, a míček je na forhendu.",
         "animation": [
           {
             "at": "bh",
-            "blade": "bh"
+            "blade": "bh",
+            "air": true,
+            "h": 0.1,
+            "roll": 120
           },
           {
             "at": "front",
             "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.2,
+            "roll": 270
           },
           {
             "at": "fh",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": 420
+          },
+          {
+            "at": "fh",
+            "blade": "fh",
+            "air": true,
+            "h": 0.1,
+            "roll": 420
           }
         ]
       },
@@ -1054,22 +1321,37 @@
           {
             "at": "bh",
             "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": 120
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.2,
+            "roll": 270
           },
           {
             "at": "fh",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": 420
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.2,
+            "roll": 270
           },
           {
             "at": "bh",
             "blade": "bh",
-            "air": true
-          },
-          {
-            "at": "fh",
-            "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": 120
           }
         ]
       }
@@ -1086,7 +1368,8 @@
         "reliability": "inspirace"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Zorro, které začíná na bekhendu a končí na forhendu."
   },
   {
     "setupId": "spot",
@@ -1123,7 +1406,17 @@
             "at": "front",
             "blade": "fh",
             "air": true,
-            "hand": "top"
+            "h": 0.08,
+            "roll": 90,
+            "oneHand": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.08,
+            "roll": 90,
+            "oneHand": true
           }
         ]
       },
@@ -1138,13 +1431,33 @@
             "at": "front",
             "blade": "fh",
             "air": true,
-            "hand": "top"
+            "h": 0.1,
+            "roll": 90,
+            "oneHand": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.2,
+            "roll": -30,
+            "oneHand": true
           },
           {
             "at": "front",
             "blade": "bh",
             "air": true,
-            "hand": "top"
+            "h": 0.12,
+            "roll": -150,
+            "oneHand": true
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.1,
+            "roll": -270,
+            "oneHand": true
           }
         ]
       },
@@ -1159,13 +1472,25 @@
             "at": "fh",
             "blade": "fh",
             "air": true,
-            "hand": "top"
+            "h": 0.1,
+            "roll": 60,
+            "oneHand": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.2,
+            "roll": -60,
+            "oneHand": true
           },
           {
             "at": "bh",
             "blade": "bh",
             "air": true,
-            "hand": "top"
+            "h": 0.1,
+            "roll": -240,
+            "oneHand": true
           }
         ]
       },
@@ -1180,25 +1505,41 @@
             "at": "fh",
             "blade": "fh",
             "air": true,
-            "hand": "top"
+            "h": 0.1,
+            "roll": 60,
+            "oneHand": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.2,
+            "roll": -60,
+            "oneHand": true
           },
           {
             "at": "bh",
             "blade": "bh",
             "air": true,
-            "hand": "top"
+            "h": 0.1,
+            "roll": -240,
+            "oneHand": true
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.2,
+            "roll": -120,
+            "oneHand": true
           },
           {
             "at": "fh",
             "blade": "fh",
             "air": true,
-            "hand": "top"
-          },
-          {
-            "at": "bh",
-            "blade": "bh",
-            "air": true,
-            "hand": "top"
+            "h": 0.1,
+            "roll": 60,
+            "oneHand": true
           }
         ]
       }
@@ -1210,7 +1551,8 @@
         "reliability": "inspirace"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Zorro, když hůl drží jen horní ruka. Pro mistry."
   },
   {
     "setupId": "line",
@@ -1248,7 +1590,16 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.1,
+            "roll": 60
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.1,
+            "roll": 60
           }
         ]
       },
@@ -1338,7 +1689,8 @@
         "reliability": "inspirace"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Stojíš za brankou, míček máš na čepeli a čepelí ho kolem tyčky vložíš do branky. Pojmenované podle hry lakros."
   },
   {
     "setupId": "spot",
@@ -1456,7 +1808,8 @@
         "reliability": "inspirace"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Rychle přetáhneš míček z forhendu na bekhend a objedeš obránce z druhé strany."
   },
   {
     "setupId": "spot",
@@ -1469,7 +1822,7 @@
       "míček"
     ],
     "id": "hacek",
-    "name": "Háček (toe drag)",
+    "name": "Háček",
     "card": "Háček",
     "level": 2,
     "requires": [
@@ -1583,7 +1936,8 @@
         "reliability": "inspirace"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Míček vystrčíš do strany, čepel dáš přes něj a přitáhneš si ho zpátky, jako háčkem. Obránce sáhne po míčku, a ten už je pryč."
   },
   {
     "setupId": "spot",
@@ -1732,7 +2086,8 @@
         "reliability": "inspirace"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Otočíš se s míčkem dokola a míček ti přitom neuteče."
   },
   {
     "setupId": "spot",
@@ -1845,7 +2200,8 @@
         "reliability": "ověřené"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Míček pošleš mezi vlastníma nohama dozadu nebo dopředu."
   },
   {
     "setupId": "spot",
@@ -1884,12 +2240,24 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           }
         ]
       },
@@ -1903,17 +2271,39 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.25,
+            "roll": 90,
+            "ballOnly": true
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.06,
+            "roll": 90
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.25,
+            "roll": 90,
+            "ballOnly": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           }
         ]
       },
@@ -1927,12 +2317,24 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           }
         ]
       },
@@ -1946,12 +2348,24 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           }
         ]
       },
@@ -1965,12 +2379,24 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           }
         ]
       },
@@ -1984,12 +2410,24 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           }
         ]
       }
@@ -2021,7 +2459,8 @@
         "reliability": "ověřené"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Míček na čepeli nadskakuje a ty ho chytáš zpátky na čepel. Doma klidně výš, v zápase jen nízko pod koleny."
   },
   {
     "setupId": "spot",
@@ -2057,7 +2496,17 @@
           {
             "at": "front",
             "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           }
         ]
       },
@@ -2071,12 +2520,24 @@
           {
             "at": "front",
             "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           }
         ]
       },
@@ -2090,17 +2551,39 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
-          },
-          {
-            "at": "front",
-            "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.06,
+            "roll": 90
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           }
         ]
       },
@@ -2114,12 +2597,39 @@
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.06,
+            "roll": 90
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
           },
           {
             "at": "front",
             "blade": "bh",
-            "air": true
+            "air": true,
+            "h": 0.06,
+            "roll": 90
+          },
+          {
+            "at": "front",
+            "blade": "bh",
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.06,
+            "roll": 90
           }
         ]
       }
@@ -2136,7 +2646,8 @@
         "reliability": "inspirace"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Žonglování, kdy míček nadskakuje střídavě z forhendu a z bekhendu."
   },
   {
     "setupId": "spot",
@@ -2171,13 +2682,23 @@
         "voice": "Špičkou boty jemně nadzvedni míček.",
         "animation": [
           {
-            "at": "back",
-            "blade": "fh"
+            "at": "fh",
+            "blade": "fh",
+            "roll": 0,
+            "kick": true
           },
           {
-            "at": "front",
+            "at": "fh",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.12,
+            "roll": 0,
+            "ballOnly": true
+          },
+          {
+            "at": "fh",
+            "blade": "fh",
+            "roll": 0
           }
         ]
       },
@@ -2189,18 +2710,25 @@
         "voice": "Nadzvedni a chyť na čepel!",
         "animation": [
           {
-            "at": "back",
-            "blade": "fh"
+            "at": "fh",
+            "blade": "fh",
+            "roll": 0,
+            "kick": true
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.08,
+            "roll": 90
           }
         ]
       },
@@ -2212,18 +2740,25 @@
         "voice": "Teď pět z deseti.",
         "animation": [
           {
-            "at": "back",
-            "blade": "fh"
+            "at": "fh",
+            "blade": "fh",
+            "roll": 0,
+            "kick": true
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.08,
+            "roll": 90
           }
         ]
       },
@@ -2235,23 +2770,40 @@
         "voice": "Nakopni, chyť a žongluj. Pod koleny v pořádku, nad koleny je to jen domácí frajeřinka.",
         "animation": [
           {
-            "at": "back",
-            "blade": "fh"
+            "at": "fh",
+            "blade": "fh",
+            "roll": 0,
+            "kick": true
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.08,
+            "roll": 90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.3,
+            "roll": 90,
+            "ballOnly": true
+          },
+          {
+            "at": "front",
+            "blade": "fh",
+            "air": true,
+            "h": 0.08,
+            "roll": 90
           }
         ]
       }
@@ -2268,7 +2820,8 @@
         "reliability": "ověřené"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Botou nadhodíš míček a chytíš ho na čepel."
   },
   {
     "setupId": "spot",
@@ -2308,12 +2861,15 @@
         "animation": [
           {
             "at": "front",
-            "blade": "fh"
+            "blade": "fh",
+            "roll": -90
           },
           {
             "at": "front",
             "blade": "fh",
-            "air": true
+            "air": true,
+            "h": 0.12,
+            "roll": 90
           },
           {
             "at": 2,
@@ -2380,6 +2936,7 @@
         "reliability": "ověřené"
       }
     ],
-    "confidence": "odvozené"
+    "confidence": "odvozené",
+    "about": "Nabereš míček na čepel a opatrně ho položíš na cíl. Zkouška jemných rukou."
   }
 ]

@@ -71,7 +71,9 @@ export default function home({ profileId }, { go }) {
     const tile = (ic, label, fn, test) => { const b = btn(`${icon(ic)}<span>${label}</span>`, 'card tile', fn, { test }); return b; };
     tiles.append(
       ...m4HomeTiles(p, go), // M4: Souboje a frajeřinky + Dnešní frajeřinka + rychlé volby
+      tile('star', 'Triky', () => go('tricks', { profileId: p.id }), 'tile-tricks'),
       tile('grid', 'Cviky', () => go('drills', { profileId: p.id }), 'tile-drills'),
+      tile('info', 'Slovníček', () => go('glossary', { profileId: p.id }), 'tile-glossary'),
       tile('map', 'Stanoviště', () => go('stations', { profileId: p.id }), 'tile-stations'),
       tile('trophy', 'Odměny', () => go('rewards', { profileId: p.id }), 'tile-rewards'),
       tile('levels', 'Moje cesta', () => go('levels', { profileId: p.id }), 'tile-levels'),

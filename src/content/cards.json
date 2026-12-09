@@ -135,7 +135,7 @@
     "id": "card-hook-master",
     "name": "Mistr kliček",
     "rarity": "legend",
-    "description": "Dvojitý tah špičkou bez chyby.",
+    "description": "Dvojitý háček bez chyby.",
     "unlock": {
       "type": "drill",
       "id": "toe-drag-double"

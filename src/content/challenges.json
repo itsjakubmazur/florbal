@@ -284,7 +284,8 @@
         "type": "video",
         "reliability": "inspirace"
       }
-    ]
+    ],
+    "learnTrick": "zorro-strelec"
   },
   {
     "homeOnly": true,
@@ -321,7 +322,8 @@
         "type": "článek",
         "reliability": "inspirace"
       }
-    ]
+    ],
+    "learnTrick": "zonglovani"
   },
   {
     "homeOnly": false,
@@ -359,7 +361,8 @@
         "type": "metodika",
         "reliability": "ověřené"
       }
-    ]
+    ],
+    "learnTrick": "balanc"
   },
   {
     "homeOnly": false,
@@ -601,7 +604,8 @@
         "type": "video",
         "reliability": "inspirace"
       }
-    ]
+    ],
+    "learnTrick": "zorro-strelec"
   },
   {
     "homeOnly": true,
@@ -634,7 +638,8 @@
         "type": "video",
         "reliability": "inspirace"
       }
-    ]
+    ],
+    "learnTrick": "lacrosse"
   },
   {
     "homeOnly": false,

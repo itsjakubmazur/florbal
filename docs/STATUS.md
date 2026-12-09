@@ -8,6 +8,7 @@
 | M3 Jádro PWA | hotovo, nasazeno na https://itsjakubmazur.github.io/florbal/ |
 | M4 Obsah a hra | hotovo: výzvy, triky, testy, karty, 266 hlasových hlášek, unslop všech obrazovek (33 testů) |
 | M5 QA a předání | hotovo: QA (Chromium 124, WebKit 76 testů, Lighthouse), nálezy N1–N12 opraveny, licence, návod pro rodiče (`docs/INSTALL.md`), 370 hlášek |
+| M6 Srozumitelnost | 2026-12-09: přepis 46 cviků a triků, Zorro po krocích, slovníček, nákresy zblízka a zezadu (D24), 371 hlášek; oponentura `research/review-3.md`, QA `docs/QA.md` |
 
 ## Zbývá (2026-11-13)
 1. Nasazení: hotovo přes GitHub Pages (19. 11. 2026). Nová verze = `git push` do `main`.

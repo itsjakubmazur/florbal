@@ -127,7 +127,7 @@
     "equipment": [
       "hůl"
     ],
-    "voiceIntro": "Chyť hůl oběma rukama a kresli čepelí po zemi malé kroužky. Zápěstí jsou měkká jako guma.",
+    "voiceIntro": "Chyť hůl oběma rukama a kresli čepelí po zemi malé kroužky, jako když mícháš polévku. Ruce jsou měkké jako guma.",
     "coachingPoints": [
       "Čepel zůstává u země",
       "Kroužky dělají zápěstí, ne ramena",
@@ -298,10 +298,7 @@
     "setupId": "spot",
     "pattern": [
       {
-        "at": "fh"
-      },
-      {
-        "at": "bh"
+        "at": "front"
       }
     ],
     "loop": true,
@@ -361,10 +358,7 @@
     "setupId": "spot",
     "pattern": [
       {
-        "at": "fh"
-      },
-      {
-        "at": "bh"
+        "at": "front"
       }
     ],
     "loop": true,
@@ -423,9 +417,6 @@
     "grip": "obouruč",
     "setupId": "spot",
     "pattern": [
-      {
-        "at": "front"
-      },
       {
         "at": "front"
       }
@@ -682,7 +673,7 @@
       "hůl",
       "4 kužely"
     ],
-    "voiceIntro": "Projdi slalom bez míčku, čepel klouže po zemi. Zpátky se vrať rovně vedle kuželů.",
+    "voiceIntro": "Projdi mezi kužely jako had, bez míčku. Čepel klouže po zemi s tebou. Zpátky se vrať rovně vedle kuželů.",
     "coachingPoints": [
       "Čepel stále na zemi",
       "Malé kroky kolem kuželu",
@@ -724,9 +715,6 @@
     "grip": "obouruč",
     "setupId": "spot",
     "pattern": [
-      {
-        "at": "front"
-      },
       {
         "at": "front"
       }
@@ -823,7 +811,7 @@
       "míček",
       "3 kužely"
     ],
-    "voiceIntro": "Doveď míček ke žlutému kuželu, objeď ho a vrať se domů. Podruhé ho objeď z druhé strany.",
+    "voiceIntro": "Doveď míček ke žlutému kuželu, objeď ho a vrať se do domečku. Příště ho objeď z druhé strany.",
     "coachingPoints": [
       "Ke kuželu klidně",
       "Kolem kuželu těsně",
@@ -898,7 +886,7 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Přetahuj míček a přitom dělej malé úkroky k červenému a k modrému kuželu.",
+    "voiceIntro": "Přetahuj míček před sebou ze strany na stranu a přitom dělej malé úkroky bokem: k červenému kuželu a pak k modrému.",
     "coachingPoints": [
       "Nohy se nekříží",
       "Míček před tělem",
@@ -1203,11 +1191,11 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Přetahuj míček před sebou z forhendu na bekhend a zpátky. Potichu, jako by spalo miminko.",
+    "voiceIntro": "Míček leží před tvými botami. Posílej ho čepelí ze strany na stranu, jako stěrač na autě. Potichu, jako by spalo miminko.",
     "coachingPoints": [
       "Kolena pokrčená",
-      "Míček před tělem, ne u bot",
-      "Měkké ruce, žádné ťukání"
+      "Míček je kousek před botami, ne u nich",
+      "Čepel míček měkce chytí a pošle zpátky, žádné ťukání"
     ],
     "commonMistakes": [
       "Tluče čepelí a míček odskakuje",
@@ -1294,7 +1282,7 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Teď široce: táhni míček až k červenému kuželu a pak až k modrému. Celé tělo jde s ním.",
+    "voiceIntro": "Teď široce: dotáhni míček až k červenému kuželu a pak až k modrému. Nohy stojí, natahují se ruce a tělo se nakloní s míčkem.",
     "coachingPoints": [
       "Ruce daleko od těla",
       "Váha jde z nohy na nohu",
@@ -1343,11 +1331,11 @@
     "setupId": "spot",
     "pattern": [
       {
-        "at": "fh",
+        "at": "fh-toe",
         "blade": "fh"
       },
       {
-        "at": "bh",
+        "at": "bh-toe",
         "blade": "bh"
       }
     ],
@@ -1370,8 +1358,8 @@
     "voiceIntro": "Rychlé ruce: krátce přetahuj od špičky jedné boty ke špičce druhé. Rychle, ale potichu!",
     "coachingPoints": [
       "Krátké pohyby",
-      "Hlavně zápěstí",
-      "Nakoukni a zvedni oči"
+      "Pracují hlavně zápěstí",
+      "Na míček jen mrkni a zase zvedni oči"
     ],
     "commonMistakes": [
       "Zrychlí a ztratí míček, zkus o kousek pomaleji"
@@ -1458,10 +1446,10 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Tři malé doteky před sebou a na čtyři šup daleko do strany. Poslouchej, kam řeknu.",
+    "voiceIntro": "Raz, dva, tři: tři malá přetažení před sebou. Hop: jedno dlouhé přetažení daleko do strany, kterou řeknu.",
     "coachingPoints": [
-      "Počítej v duchu raz, dva, tři",
-      "Na čtyři široký tah",
+      "Raz, dva, tři jsou malá a rychlá",
+      "Na hop dlouhý tah daleko do strany",
       "Kolena pořád pokrčená"
     ],
     "commonMistakes": [
@@ -1524,15 +1512,15 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Míček je vedle tebe na forhendu. Posouvej ho dopředu a dozadu, nohy se nehýbou.",
+    "voiceIntro": "Míček je vedle tebe u boty na straně forhendu. Posouvej ho podél boty dopředu a dozadu. Nohy stojí.",
     "coachingPoints": [
-      "Nohy čelem k tabletu",
-      "Míček jezdí podél boty",
-      "Pracuje horní ruka"
+      "Nohy i břicho čelem k tabletu",
+      "Míček jezdí podél boty jako vláček po kolejích",
+      "Nejvíc pracuje horní ruka"
     ],
     "commonMistakes": [
       "Otáčí se celým tělem",
-      "Míček utíká dozadu za paty"
+      "Míček odjede od boty tak daleko, že na něj nedosáhneš"
     ],
     "progression": "fh-flip-dribble",
     "regression": "fh-bh-front",
@@ -1583,7 +1571,7 @@
         "blade": "bh"
       },
       {
-        "at": "back",
+        "at": "bh-heel",
         "blade": "bh"
       }
     ],
@@ -1603,9 +1591,9 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Míček je vedle tebe na bekhendu a jezdí dopředu a dozadu. Bekhend je stejně důležitý jako forhend!",
+    "voiceIntro": "Teď druhá strana: míček je u boty na straně bekhendu a jezdí dopředu a dozadu. Bekhend je stejně důležitý jako forhend!",
     "coachingPoints": [
-      "Čepel nakloněná nad míček",
+      "Čepel je nad míčkem trochu nakloněná, jako stříška",
       "Nohy čelem k tabletu",
       "Měkce, bez ťukání"
     ],
@@ -1682,15 +1670,15 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Míček zůstává na forhendové straně těla. Dopředu ho posuneš forhendem, pak čepel překlopíš a stáhneš ho zpátky bekhendem.",
+    "voiceIntro": "Míček jezdí jen vedle forhendové boty. Dopředu ho strčíš forhendem. Pak čepel přeskočí přes míček na druhou stranu a bekhendem si ho stáhneš zpátky.",
     "coachingPoints": [
-      "Čepel překlápí zápěstí",
-      "Míček nepřechází před tělo",
-      "Pomalu, pak rychleji"
+      "Čepel přes míček přetočí zápěstí",
+      "Míček nejezdí před tělo, zůstává u forhendové boty",
+      "Nejdřív pomalu, pak rychleji"
     ],
     "commonMistakes": [
       "Přetáhne míček před sebe na bekhend",
-      "Čepel se nepřeklopí, jen tlačí"
+      "Čepel přes míček nepřeskočí, jen tlačí"
     ],
     "progression": "fh-bh-switch",
     "regression": "fh-only-side",
@@ -1711,7 +1699,7 @@
   },
   {
     "id": "fh-bh-switch",
-    "name": "Hokejový a florbalový driblink",
+    "name": "Dva druhy driblinku",
     "level": 3,
     "minAge": 7,
     "category": "tahy",
@@ -1753,7 +1741,7 @@
       }
     ],
     "loop": true,
-    "callMode": "směr",
+    "callMode": "žádný",
     "tempoBpm": 60,
     "durationSec": 40,
     "reps": null,
@@ -1768,14 +1756,14 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Střídáme: dvakrát přetáhni před sebou z forhendu na bekhend, pak dvakrát florbalový driblink vedle forhendové nohy.",
+    "voiceIntro": "Střídáš dva driblinky a počítáš si sám. Čtyřikrát přetáhni míček před sebou ze strany na stranu. Pak dvakrát jen u forhendové boty: dopředu forhendem, zpátky bekhendem. A znova.",
     "coachingPoints": [
-      "Poslouchej, co hlásím",
+      "Počítej si nahlas",
       "Plynule, bez zastavení",
       "Hlava nahoře"
     ],
     "commonMistakes": [
-      "Zapomene přepnout, nevadí, poslouchej Trenéra"
+      "Zapomene přepnout, nevadí, začni znova od přetahování"
     ],
     "progression": null,
     "regression": "fh-flip-dribble",
@@ -1837,10 +1825,10 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Dvakrát přetáhni blízko u sebe a pak natáhni ruce a vezmi míček daleko ke kuželům.",
+    "voiceIntro": "Dvakrát přetáhni míček blízko u bot. Pak natáhni ruce a dotáhni ho daleko až ke kuželu.",
     "coachingPoints": [
-      "Daleko = ruce natažené",
-      "Blízko = ruce u sebe",
+      "Daleko: ruce natažené",
+      "Blízko: ruce u sebe",
       "Kolena pokrčená celou dobu"
     ],
     "commonMistakes": [
@@ -1930,11 +1918,11 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Veď míček po velkém kruhu před sebou. U nohou ho vezeš špičkou, daleko patou čepele.",
+    "voiceIntro": "Nakresli míčkem velké kolo před sebou: od bot až ke kuželům a zase zpátky. Nohy stojí, natahují se ruce.",
     "coachingPoints": [
-      "Spodní ruka klouže po holi",
-      "Kruh je kulatý, ne hranatý",
-      "Po jednom kole jeď obráceně"
+      "Spodní ruka po holi klouže nahoru a dolů",
+      "Kolo je kulaté, ne hranaté",
+      "Po jednom kole jeď na druhou stranu"
     ],
     "commonMistakes": [
       "Kruh se zmenší jen na malé kolečko"
@@ -1999,10 +1987,10 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Nakresli míčkem ležatou osmičku kolem obou kuželů. Kolem červeného bekhendem, kolem modrého forhendem.",
+    "voiceIntro": "Objížděj míčkem oba kužely, jako bys kreslil ležatou osmičku. Červený kužel objeď bekhendem, modrý forhendem a mezi nimi vždycky projeď prostředkem.",
     "coachingPoints": [
-      "Míček těsně kolem kuželu",
-      "Uprostřed přetoč čepel",
+      "Míček jede těsně kolem kuželu",
+      "Uprostřed přehoď míček na druhou stranu čepele",
       "Kolena pokrčená"
     ],
     "commonMistakes": [
@@ -2069,7 +2057,7 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Teď osmička na druhou stranu. Je to těžší, tak klidně pomalu.",
+    "voiceIntro": "Teď osmička obráceně: prostředkem mezi kužely jede míček k tobě, ne od tebe. Červený zase bekhendem, modrý forhendem. Klidně pomalu.",
     "coachingPoints": [
       "Míček jede nejdřív dozadu k tobě",
       "Malé doteky",
@@ -2112,7 +2100,7 @@
     "setupId": "spot",
     "pattern": [
       {
-        "at": "front",
+        "at": "fh-toe",
         "blade": "fh"
       },
       {
@@ -2128,7 +2116,7 @@
         "blade": "fh"
       },
       {
-        "at": "front",
+        "at": "bh-toe",
         "blade": "bh"
       },
       {
@@ -2136,7 +2124,7 @@
         "blade": "bh"
       },
       {
-        "at": "back",
+        "at": "bh-heel",
         "blade": "bh"
       },
       {
@@ -2160,7 +2148,7 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Objeď míčkem jednu botu dokola, forhendem. Pak tu druhou bekhendem.",
+    "voiceIntro": "Objeď míčkem dokola botu na straně forhendu: před botou, vedle ní, za patou a mezi nohama zpátky dopředu. Pak stejně druhou botu bekhendem.",
     "coachingPoints": [
       "Nohy široko",
       "Míček blízko boty",
@@ -2212,6 +2200,10 @@
         "blade": "fh"
       },
       {
+        "at": "bh-heel",
+        "blade": "bh"
+      },
+      {
         "at": "bh",
         "blade": "bh"
       },
@@ -2222,6 +2214,10 @@
       {
         "at": "between",
         "blade": "bh"
+      },
+      {
+        "at": "back",
+        "blade": "fh"
       },
       {
         "at": "fh",
@@ -2244,11 +2240,11 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Míček jede osmičku kolem tvých bot a mezi nohama. Nohy dej hodně široko.",
+    "voiceIntro": "Míček projede mezi nohama dozadu, oběhne patu a vrátí se dopředu kolem boty. Pak totéž kolem druhé nohy. Nohy dej hodně široko.",
     "coachingPoints": [
       "Široký stoj",
       "Mezi nohama měkce",
-      "Přetáčej čepel zápěstím"
+      "Čepel přetáčí zápěstí"
     ],
     "commonMistakes": [
       "Míček zůstane zaseknutý mezi botami"
@@ -2299,7 +2295,7 @@
         "blade": "fh"
       },
       {
-        "at": "front",
+        "at": "fh-toe",
         "blade": "fh"
       },
       {
@@ -2307,7 +2303,7 @@
         "blade": "bh"
       },
       {
-        "at": "back",
+        "at": "bh-heel",
         "blade": "bh"
       },
       {
@@ -2315,7 +2311,7 @@
         "blade": "bh"
       },
       {
-        "at": "front",
+        "at": "bh-toe",
         "blade": "bh"
       }
     ],
@@ -2335,7 +2331,7 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Stáhni míček dozadu až za paty a zase ho vrať dopředu. Ramena se otočí s ním.",
+    "voiceIntro": "Stáhni míček podél boty dozadu až za paty a zase ho vrať dopředu. Pak totéž u druhé boty bekhendem. Ramena se otáčejí s míčkem.",
     "coachingPoints": [
       "Otoč ramena, ne jen ruce",
       "Čepel zůstává na zemi",
@@ -2382,20 +2378,20 @@
         "blade": "bh"
       },
       {
-        "at": "front",
+        "at": "fh-toe",
         "blade": "fh"
       },
       {
-        "at": "back",
+        "at": "bh-heel",
         "blade": "fh"
       },
       {
-        "at": "front",
+        "at": "bh-toe",
         "blade": "bh"
       }
     ],
     "loop": true,
-    "callMode": "směr",
+    "callMode": "žádný",
     "tempoBpm": 40,
     "durationSec": 30,
     "reps": null,
@@ -2410,9 +2406,9 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Míček schválně uteče za paty. Špičkou čepele ho vyhákni zpátky dopředu.",
+    "voiceIntro": "Pošli míček mezi nohama šikmo dozadu, až za patu. Pak sáhni špičkou čepele za míček a vytáhni ho kolem boty zpátky dopředu, jako háčkem. Pak na druhou stranu.",
     "coachingPoints": [
-      "Špička čepele za míček",
+      "Špička čepele až za míček, pak táhni k sobě dopředu",
       "Krátký tah dopředu",
       "Hůl nízko, žádný švih"
     ],
@@ -2479,7 +2475,7 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Stoupni si široko. Protáhni míček mezi nohama dozadu a zase dopředu.",
+    "voiceIntro": "Stoupni si široko. Protáhni míček mezi nohama až k patám a zase dopředu.",
     "coachingPoints": [
       "Hodně široký stoj",
       "Malý tah, ne rána",
@@ -2530,7 +2526,7 @@
   },
   {
     "id": "toe-drag-fh",
-    "name": "Tah špičkou forhendem",
+    "name": "Háček forhendem",
     "level": 3,
     "minAge": 7,
     "category": "kličky",
@@ -2563,14 +2559,14 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Vystrč míček do strany na forhend. Pak přetoč čepel špičkou přes míček a stáhni ho k sobě.",
+    "voiceIntro": "Vystrč míček daleko do strany na forhend. Pak dej čepel přes míček na jeho druhou stranu a jako háčkem si ho přitáhni zpátky před sebe.",
     "coachingPoints": [
-      "Čepel přes míček jako háček",
+      "Čepel jde přes míček, ne kolem",
       "Táhne horní ruka",
       "Míček zůstává u čepele"
     ],
     "commonMistakes": [
-      "Čepel se neotočí, míček jen odťukne"
+      "Čepel přes míček nepřejde, míček jen odťukne"
     ],
     "progression": "toe-drag-double",
     "regression": "fh-only-side",
@@ -2602,7 +2598,7 @@
   },
   {
     "id": "toe-drag-bh",
-    "name": "Tah špičkou bekhendem",
+    "name": "Háček bekhendem",
     "level": 3,
     "minAge": 7,
     "category": "kličky",
@@ -2635,11 +2631,11 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Stejný tah, ale z bekhendu. Ve florbalu to jde z obou stran, tak ho budeme umět obě.",
+    "voiceIntro": "Stejný háček, ale na bekhendové straně. Vystrč míček daleko na bekhend, čepel přes míček a přitáhni si ho před sebe.",
     "coachingPoints": [
       "Míček daleko na bekhendu",
-      "Špička přes míček",
-      "Stáhni ho před sebe"
+      "Čepel přes míček",
+      "Přitáhni ho před sebe"
     ],
     "commonMistakes": [
       "Přehodí hůl na forhend"
@@ -2674,7 +2670,7 @@
   },
   {
     "id": "toe-drag-double",
-    "name": "Dvojitý tah",
+    "name": "Dvojitý háček",
     "level": 4,
     "minAge": 8,
     "category": "kličky",
@@ -2715,7 +2711,7 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Tah špičkou na forhendu, hned tah na bekhendu. Jako kouzelník, který ukáže míček a zase ho schová.",
+    "voiceIntro": "Háček na forhendu a hned háček na bekhendu. Jako kouzelník, který ukáže míček a zase ho schová.",
     "coachingPoints": [
       "Mezi tahy jeden klidný dotek",
       "Plynule",
@@ -2840,10 +2836,10 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Spodní ruku dej za záda a horní rukou veď míček před sebou a na bekhend. Jen chvilku, ruka se unaví.",
+    "voiceIntro": "Spodní ruku dej za záda. Hůl drží jen horní ruka, ta na konci hole. Pomalu přetahuj míček před sebou ze strany na stranu. Jen chvilku, ruka se unaví.",
     "coachingPoints": [
       "Malé pohyby",
-      "Hůl drž pevně za konec",
+      "Horní ruka drží hůl pevně za konec",
       "Čepel u země"
     ],
     "commonMistakes": [
@@ -2915,7 +2911,7 @@
       "2 kužely nebo boty",
       "koberec nebo deka"
     ],
-    "voiceIntro": "Před sebou držíš hůl oběma rukama. Když jde míček daleko na bekhend, pusť spodní ruku a natáhni se.",
+    "voiceIntro": "Hůl držíš oběma rukama. Když pošleš míček daleko na bekhend, pusť spodní ruku a natáhni se za ním jen horní rukou. Pak zase chyť hůl oběma.",
     "coachingPoints": [
       "Pusť spodní ruku až na bekhendu",
       "Natáhni se daleko",
@@ -3467,7 +3463,7 @@
         "blade": "fh"
       },
       {
-        "at": "back",
+        "at": "fh-toe",
         "blade": "fh"
       },
       {
@@ -3479,7 +3475,7 @@
         "blade": "bh"
       },
       {
-        "at": "back",
+        "at": "bh-toe",
         "blade": "bh"
       },
       {
@@ -3580,7 +3576,7 @@
     ],
     "voiceIntro": "Doveď míček forhendem ke kuželu, který řeknu, a hned zpátky do domečku.",
     "coachingPoints": [
-      "Míček před tělem, na forhendu",
+      "Míček je před tebou, trochu na straně forhendu",
       "U kuželu zpomal",
       "Zpátky couvej s míčkem"
     ],
@@ -3668,7 +3664,7 @@
     ],
     "voiceIntro": "Teď stejně, ale jen bekhendem. Bekhend je tvoje druhá silná strana.",
     "coachingPoints": [
-      "Čepel nakloněná nad míček",
+      "Čepel je nad míčkem trochu nakloněná",
       "Malé doteky",
       "Hlava nahoře"
     ],
@@ -3754,9 +3750,9 @@
       "míček",
       "3 kužely"
     ],
-    "voiceIntro": "Objeď celý trojúhelník forhendem. Začni modrým kuželem a míček drž venku.",
+    "voiceIntro": "Objeď s míčkem všechny tři kužely dokola, jen forhendem. Začni u modrého. Kužely jsou uprostřed kruhu, míček jede po kraji.",
     "coachingPoints": [
-      "Míček je venku, ty uvnitř",
+      "Ty jsi blíž ke kuželům, míček je z vnější strany",
       "Těsně kolem kuželu",
       "Kolena pokrčená v zatáčce"
     ],
@@ -3831,10 +3827,10 @@
       "míček",
       "3 kužely"
     ],
-    "voiceIntro": "Teď obráceně a bekhendem. Začni červeným kuželem.",
+    "voiceIntro": "Teď kolem trojúhelníku na druhou stranu a jen bekhendem. Začni u červeného kuželu.",
     "coachingPoints": [
-      "Míček venku na bekhendu",
-      "Čepel nad míčkem",
+      "Míček na bekhendu, z vnější strany",
+      "Čepel je nad míčkem trochu nakloněná",
       "Klidné tempo"
     ],
     "commonMistakes": [
@@ -3899,9 +3895,9 @@
       "míček",
       "3 kužely"
     ],
-    "voiceIntro": "Velká osmička kolem červeného a modrého kuželu. Řeknu barvu, kolem kterého jedeš.",
+    "voiceIntro": "Velká ležatá osmička kolem červeného a modrého kuželu. Řeknu barvu a ty ten kužel objedeš.",
     "coachingPoints": [
-      "Uprostřed přetoč čepel",
+      "Uprostřed přehoď míček na druhou stranu čepele",
       "Míček blízko kuželu",
       "Hlava nahoře"
     ],
@@ -4177,7 +4173,7 @@
       "míček",
       "3 kužely"
     ],
-    "voiceIntro": "Jeď ke žlutému kuželu, otoč se kolem něj a uteč zpátky. Jednou přes forhend, jednou přes bekhend.",
+    "voiceIntro": "Jeď ke žlutému kuželu, objeď ho a uteč zpátky do domečku. Jednou kolem něj forhendem, jednou bekhendem.",
     "coachingPoints": [
       "Tělo mezi kuželem a míčkem",
       "Otočka těsně",
@@ -4272,7 +4268,7 @@
       "míček",
       "3 kužely"
     ],
-    "voiceIntro": "Žlutý kužel je obránce. Přijeď k němu s míčkem na forhendu, ramenem naznač forhend a objeď ho bekhendem.",
+    "voiceIntro": "Žlutý kužel je obránce. Přijeď k němu s míčkem na forhendu, ramenem a hlavou naoko ukaž, že ho objedeš forhendem, a pak ho rychle objeď z druhé strany bekhendem.",
     "coachingPoints": [
       "Finta ramenem a hlavou",
       "Pak rychle druhou stranou",
@@ -4357,7 +4353,7 @@
       "míček",
       "3 kužely"
     ],
-    "voiceIntro": "Přijeď ke žlutému kuželu s míčkem na bekhendu. Naznač, že jedeš dál, a přetáhni míček na forhend.",
+    "voiceIntro": "Přijeď ke žlutému kuželu s míčkem na bekhendu. Udělej, že pojedeš rovně dál, a rychle přetáhni míček na forhend kolem kuželu.",
     "coachingPoints": [
       "Míček na bekhendu daleko od kuželu",
       "Rychlé přetažení",
@@ -4401,7 +4397,7 @@
   },
   {
     "id": "toe-drag-cone",
-    "name": "Tah špičkou u kuželu",
+    "name": "Háček u kuželu",
     "level": 4,
     "minAge": 8,
     "category": "kličky",
@@ -4411,10 +4407,6 @@
     "pattern": [
       {
         "at": 3,
-        "blade": "fh"
-      },
-      {
-        "at": "front",
         "blade": "fh"
       },
       {
@@ -4429,10 +4421,6 @@
       },
       {
         "at": 3,
-        "blade": "bh"
-      },
-      {
-        "at": "front",
         "blade": "bh"
       },
       {
@@ -4461,14 +4449,14 @@
       "míček",
       "3 kužely"
     ],
-    "voiceIntro": "U žlutého kuželu stáhni míček špičkou k sobě a objeď kužel z druhé strany.",
+    "voiceIntro": "Jeď ke žlutému kuželu s míčkem na forhendu. Těsně před ním si ho háčkem přitáhni na bekhend a objeď kužel z druhé strany.",
     "coachingPoints": [
-      "Tah špičkou těsně před kuželem",
+      "Háček těsně před kuželem",
       "Hned změna směru",
       "Obě strany"
     ],
     "commonMistakes": [
-      "Tah je daleko od kuželu"
+      "Háček je daleko od kuželu"
     ],
     "progression": "triangle-combo",
     "regression": "fake-cone",
@@ -4550,11 +4538,11 @@
       "míček",
       "3 kužely"
     ],
-    "voiceIntro": "Jen horní rukou doveď míček k červenému a modrému kuželu. Krátce, ruka se unaví.",
+    "voiceIntro": "Jen horní rukou doveď míček k červenému a k modrému kuželu. Spodní ruku dej do strany jako křídlo. Krátce, ruka se unaví.",
     "coachingPoints": [
       "Pomalu",
       "Míček blízko čepele",
-      "Spodní ruka pomáhá s rovnováhou"
+      "Volná ruka drží rovnováhu"
     ],
     "commonMistakes": [
       "Hůl se rozkývá"
@@ -4640,7 +4628,7 @@
       "míček",
       "3 kužely"
     ],
-    "voiceIntro": "Tři přetažení na místě, pak jeď ke žlutému kuželu, otoč se a vrať se. A znova!",
+    "voiceIntro": "Tři přetažení na místě, pak jeď ke žlutému kuželu, objeď ho a vrať se do domečku. A znova!",
     "coachingPoints": [
       "Na místě rychlé ruce",
       "Ke kuželu hlava nahoře",
@@ -5050,7 +5038,7 @@
       "míček",
       "4 kužely"
     ],
-    "voiceIntro": "Každý roh má svou barvu, jako ovoce v ovocném salátu. Řeknu barvu a ty tam dovedeš míček.",
+    "voiceIntro": "Každý roh má svou barvu. Řeknu barvu a ty tam dovedeš míček.",
     "coachingPoints": [
       "Poslouchej barvu",
       "Míček před sebou",
@@ -5135,7 +5123,7 @@
     ],
     "voiceIntro": "Veď míček forhendem kolem celého čtverce, začni modrým kuželem. Oči dopředu!",
     "coachingPoints": [
-      "Míček na kraji oka, ne pod nosem",
+      "Míček vidíš koutkem oka, hlava je nahoře",
       "U rohu zpomal",
       "Kolena pokrčená"
     ],
@@ -5287,7 +5275,7 @@
       "míček",
       "4 kužely"
     ],
-    "voiceIntro": "Jezdi šikmo přes čtverec: z jedničky na trojku, z dvojky na čtyřku. Uprostřed nic nesrazíš.",
+    "voiceIntro": "Jezdi šikmo přes čtverec: z jedničky na trojku, z dvojky na čtyřku. Uprostřed nic nestojí, jen tam projedeš.",
     "coachingPoints": [
       "Šikmo přes střed",
       "U kuželu otoč čepel",
@@ -5374,7 +5362,7 @@
       "míček",
       "4 kužely"
     ],
-    "voiceIntro": "Kolem každého kuželu udělej celou otočku s míčkem. U červeného a zeleného bekhendem, u modrého a žlutého forhendem.",
+    "voiceIntro": "U každého kuželu ho s míčkem objeď jednou celý dokola. Červený a zelený bekhendem, modrý a žlutý forhendem.",
     "coachingPoints": [
       "Těsně kolem kuželu",
       "Tělo chrání míček",
@@ -5555,11 +5543,11 @@
       "míček",
       "4 kužely"
     ],
-    "voiceIntro": "Slalom: míček a ty jedete kolem kuželů ze stejné strany. Zpátky dojeď rovně vedle řady.",
+    "voiceIntro": "Slalom: kličkuj s míčkem mezi kužely jako had, jednou kolem kuželu z jedné strany, pak z druhé. Ty jsi blíž ke kuželu, míček jede z vnější strany. Zpátky dojeď rovně vedle řady.",
     "coachingPoints": [
       "Malé doteky mezi kužely",
       "Kolena pokrčená",
-      "Na forhendové straně forhend, na bekhendové bekhend"
+      "Míček jede vždycky z vnější strany, ty jsi blíž ke kuželu."
     ],
     "commonMistakes": [
       "Shazuje kužely",
@@ -5664,7 +5652,7 @@
       "míček",
       "4 kužely"
     ],
-    "voiceIntro": "Slalom tam, otočka kolem zeleného kuželu a slalomem zpátky domů.",
+    "voiceIntro": "Slalom tam, na konci objeď zelený kužel dokola a slalomem zpátky do domečku.",
     "coachingPoints": [
       "Otočka těsně kolem posledního",
       "Zpátky stejně pečlivě",
@@ -5759,7 +5747,7 @@
       "míček",
       "4 kužely"
     ],
-    "voiceIntro": "Normální slalom, ale míček vedeš celou dobu jen forhendem.",
+    "voiceIntro": "Normální slalom, ale míček vedeš celou dobu jen forhendem. Na straně bekhendu se musíš natáhnout.",
     "coachingPoints": [
       "Na bekhendové straně se natáhni",
       "Čepel se natáčí",
@@ -6041,7 +6029,7 @@
       "míček",
       "4 kužely"
     ],
-    "voiceIntro": "Slalom, ale kolem modrého a zeleného kuželu se otoč celým kolem.",
+    "voiceIntro": "Slalom, ale modrý a zelený kužel objeď jednou celý dokola a pak pokračuj dál.",
     "coachingPoints": [
       "Otočka těsně",
       "Tělo kryje míček",
@@ -6138,10 +6126,10 @@
       "míček",
       "4 kužely"
     ],
-    "voiceIntro": "Míček vystrč ke kuželu a hned ho stáhni špičkou zpátky. Pak dál, jako vlnka dopředu a dozadu.",
+    "voiceIntro": "Pošli míček kousek dopředu k dalšímu kuželu a pak ho čepelí kousek stáhni zpátky k sobě. Dva kroky tam, jeden zpátky, až na konec řady.",
     "coachingPoints": [
-      "Stažení špičkou",
-      "Plynulá vlnka",
+      "Stažení čepelí jako háčkem",
+      "Plynule, jako vlnka",
       "Míček nikdy daleko"
     ],
     "commonMistakes": [
@@ -6392,7 +6380,7 @@
       "míček",
       "5 kuželů"
     ],
-    "voiceIntro": "Teď objeď každý kužel zvenku obloukem a pak ostře změň směr k dalšímu.",
+    "voiceIntro": "Objeď každý kužel malým obloukem z vnější strany a hned ostře zatoč k dalšímu.",
     "coachingPoints": [
       "Oblouk těsně kolem kuželu",
       "Ostrá změna směru",
@@ -6921,9 +6909,9 @@
       "míček",
       "5 kuželů"
     ],
-    "voiceIntro": "Pro mistry: oblouk kolem kuželu, tah špičkou, oblouk, tah. Kdo to zkusí, je frajer, a bez chyby jsi mistr!",
+    "voiceIntro": "Pro mistry: oblouk kolem kuželu, háček, oblouk, háček. Kdo to zkusí, je frajer, a bez chyby jsi mistr!",
     "coachingPoints": [
-      "Tah špičkou hned za kuželem",
+      "Háček hned za kuželem",
       "Hlava nahoře mezi kužely",
       "Klidné tempo, přesnost"
     ],

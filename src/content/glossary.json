@@ -1,0 +1,157 @@
+[
+  {
+    "id": "forhend",
+    "term": "Forhend",
+    "text": "Strana, kde máš čepel, když normálně stojíš s holí. Ty ji máš {fhSide}. Forhend je i strana čepele: ta prohnutá, jako vnitřek lžíce. Na nákresech je žlutá a kulatá: F.",
+    "pic": "sides",
+    "match": [
+      "forhend"
+    ]
+  },
+  {
+    "id": "bekhend",
+    "term": "Bekhend",
+    "text": "Ta druhá strana, ty ji máš {bhSide}. Bekhend je i strana čepele: ta vypouklá, jako hřbet lžíce. Bekhendem můžeš hrát i na forhendové straně, stačí čepel přetočit. Na nákresech je modrá a hranatá: B.",
+    "pic": "sides",
+    "match": [
+      "bekhend"
+    ]
+  },
+  {
+    "id": "cepel",
+    "term": "Čepel: špička, pata, kapsa",
+    "text": "Čepel je plastová lopatka na konci hole. Špička je její konec. Pata je místo, kde čepel začíná u hole. Kapsa je prohnutí uprostřed, tam se míček drží nejlíp.",
+    "pic": "blade",
+    "match": [
+      "špička čepele",
+      "špičky čepele",
+      "špičku čepele",
+      "špičkou čepele",
+      "špičce čepele",
+      "u špičky",
+      "kaps",
+      "paty čepele",
+      "patou čepele",
+      "pata čepele"
+    ]
+  },
+  {
+    "id": "ruce",
+    "term": "Horní a spodní ruka",
+    "text": "Horní ruka drží hůl úplně nahoře, na konci. Ta řídí, kam se čepel otočí. Spodní ruka je níž na holi, pomáhá a smí po holi klouzat nahoru a dolů.",
+    "pic": "hands",
+    "match": [
+      "horní ruk",
+      "spodní ruk",
+      "horní rukou",
+      "spodní rukou"
+    ]
+  },
+  {
+    "id": "postoj",
+    "term": "Florbalový postoj",
+    "text": "Kolena pokrčená, záda rovná, čepel na zemi, hlava nahoře. Jako když se chystáš vyskočit.",
+    "pic": "stance",
+    "match": [
+      "postoj",
+      "kolena pokrčen"
+    ]
+  },
+  {
+    "id": "pretazeni",
+    "term": "Přetažení",
+    "text": "Posuneš míček čepelí z jedné strany na druhou, třeba z forhendu na bekhend. Měkce, aby se míček od čepele neodrazil.",
+    "pic": "drag",
+    "match": [
+      "přetah",
+      "přetáh"
+    ]
+  },
+  {
+    "id": "driblink",
+    "term": "Driblink",
+    "text": "Vedení míčku čepelí, aby ti neutekl. Před tělem přetahuješ ze strany na stranu. U boty strkáš míček forhendem dopředu a bekhendem zpátky.",
+    "pic": "drag",
+    "match": [
+      "driblink"
+    ]
+  },
+  {
+    "id": "pres-micek",
+    "term": "Čepel přes míček",
+    "text": "Čepel přeskočí nad míčkem na jeho druhou stranu, aby ho mohla táhnout zpátky. Dělá to zápěstí horní ruky.",
+    "pic": "flip",
+    "match": [
+      "přes míček",
+      "překlop",
+      "přeskočí"
+    ]
+  },
+  {
+    "id": "hacek",
+    "term": "Háček",
+    "text": "Míček vystrčíš do strany, čepel dáš přes něj a přitáhneš si ho zpátky. Obránce sáhne po míčku, a ten už je pryč.",
+    "pic": "hook",
+    "match": [
+      "háč"
+    ]
+  },
+  {
+    "id": "domecek",
+    "term": "Domeček",
+    "text": "Místo, kde stojíš na začátku. Na nákresu je to čtverec z čárek. Po každém úkolu se do něj vracíš.",
+    "pic": "home",
+    "match": [
+      "domeč"
+    ]
+  },
+  {
+    "id": "osmicka",
+    "term": "Osmička",
+    "text": "Míček jede kolem dvou kuželů po cestě, která vypadá jako ležatá osmička nebo jako brýle: kolem jednoho, prostředkem, kolem druhého a zase prostředkem.",
+    "pic": "eight",
+    "match": [
+      "osmič"
+    ]
+  },
+  {
+    "id": "slalom",
+    "term": "Slalom",
+    "text": "Kličkuješ s míčkem mezi kužely jako had: jeden kužel objedeš z jedné strany, další z druhé.",
+    "pic": "slalom",
+    "match": [
+      "slalom",
+      "jako had"
+    ]
+  },
+  {
+    "id": "nabrani",
+    "term": "Nabrání",
+    "text": "Dostaneš míček ze země nahoru na čepel, jen holí, bez rukou. Čepel položíš shora na míček, rychle ji stáhneš k sobě a podsuneš pod míček.",
+    "pic": "pickup",
+    "match": [
+      "nabr",
+      "naber"
+    ]
+  },
+  {
+    "id": "na-cepeli",
+    "term": "Míček na čepeli",
+    "text": "Míček leží na čepeli a nespadne. Čepel je pod ním jako talíř.",
+    "pic": "onblade",
+    "match": [
+      "na čepeli",
+      "na čepel"
+    ]
+  },
+  {
+    "id": "zorro",
+    "term": "Zorro",
+    "text": "Míček ležící na čepeli přeneseš z forhendu na bekhend. Čepel se přitom otočí kolem míčku a kreslí nízko nad zemí písmeno Z, jako Zorro mečem. V zápase jen pod koleny.",
+    "pic": "zorro",
+    "match": [
+      "zorro"
+    ],
+    "trick": "zorro"
+  }
+]

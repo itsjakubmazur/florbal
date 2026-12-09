@@ -43,10 +43,15 @@ export function relPoint(at, s) {
     case 'front': return { x: 0, y: 0.72 };
     case 'back': return { x: s * 0.1, y: 0.12 };
     case 'between': return { x: 0, y: 0.02 };
+    case 'fh-toe': return { x: s * 0.16, y: 0.5 };
+    case 'bh-toe': return { x: -s * 0.16, y: 0.5 };
+    case 'bh-heel': return { x: -s * 0.1, y: 0.12 };
     default: return null;
   }
 }
-export const isRelative = (at) => ['fh', 'bh', 'front', 'back', 'between'].includes(at);
+export const isRelative = (at) => ['fh', 'bh', 'front', 'back', 'between', 'fh-toe', 'bh-toe', 'bh-heel'].includes(at);
+/** Cvik na místě: všechny kroky jsou u těla (forhend, bekhend, před, za, mezi nohama) → nákres zblízka bez kuželů. */
+export const isInPlace = (pattern) => Array.isArray(pattern) && pattern.length > 0 && pattern.every((p) => isRelative(p.at));
 export const parseAround = (at) => { const m = /^around:(\d)$/.exec(String(at)); return m ? Number(m[1]) : null; };
 
 /** Cíl kroku: kužel n → míček těsně před kuželem (ze strany domečku); home → před domečkem. */

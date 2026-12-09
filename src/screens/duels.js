@@ -10,6 +10,7 @@ import {
 } from '../domain/duels.js';
 import { savePhoto, mediaUrl, pickPhoto, removeMedia } from '../domain/media.js';
 import { bump } from '../domain/activity.js';
+import { getTrick, trickProgress } from '../domain/tricks.js';
 
 const TYPE_LABEL = { 'tyčka': 'Tyčka', 'odraz': 'Odraz', 'volej': 'Volej', 'cíl': 'Cíl', 'žonglování': 'Žonglování', 'slalom': 'Slalom', 'kohout': 'KOHOUT', 'vlastní': 'Vlastní' };
 
@@ -73,6 +74,16 @@ export function duelSetupScreen({ profileId, challengeId, solo = false, players:
 
     // pravidla, výbava, fotky, jen doma
     left.append(h('div', 'm4-rules', escapeHtml(ch.rules || 'Pravidla si domluvte.')));
+    // výzva stojí na triku (Zorro, žonglování…): odkaz rovnou na výuku triku krok po kroku
+    const lt = ch.learnTrick && getTrick(ch.learnTrick);
+    if (lt) {
+      const prog = await trickProgress(p.id);
+      const known = prog.doneTricks.has(lt.id);
+      const n = h('div', 'm4-note', `${icon('star')}<span class="m4-col" style="gap:var(--sp-2)"><span>${known ? `Trik <b>${escapeHtml(lt.name)}</b> už umíš.` : `Tahle výzva potřebuje trik <b>${escapeHtml(lt.name)}</b>. Ještě ho neumíš? Appka tě ho naučí krok po kroku.`}</span></span>`);
+      n.dataset.test = 'learn-trick';
+      n.querySelector('.m4-col').append(btn(`${icon('star')}${known ? 'Připomenout' : 'Nauč se'} ${escapeHtml(lt.name)}`, 'btn', () => { stopVoice(); go('trick', { profileId: p.id, trickId: lt.id }); }, { test: 'learn-trick-go' }));
+      left.append(n);
+    }
     if (ch.equipment && ch.equipment.length) left.append(h('div', 'muted', `Potřebujete: ${escapeHtml(ch.equipment.join(', '))}`));
     const hol = homeOnlyLine(ch);
     if (hol) { const n = h('div', 'm4-note warn', `${icon('warn')}<span>${escapeHtml(hol)}</span>`); n.dataset.test = 'home-only'; left.append(n); }

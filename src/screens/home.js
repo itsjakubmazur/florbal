@@ -72,6 +72,7 @@ export default function home({ profileId }, { go }) {
     tiles.append(
       ...m4HomeTiles(p, go), // M4: Souboje a frajeřinky + Dnešní frajeřinka + rychlé volby
       tile('star', 'Triky', () => go('tricks', { profileId: p.id }), 'tile-tricks'),
+      tile('goal', 'Skóre', () => go('scoreboard'), 'tile-scoreboard'),
       tile('grid', 'Cviky', () => go('drills', { profileId: p.id }), 'tile-drills'),
       tile('info', 'Slovníček', () => go('glossary', { profileId: p.id }), 'tile-glossary'),
       tile('map', 'Stanoviště', () => go('stations', { profileId: p.id }), 'tile-stations'),

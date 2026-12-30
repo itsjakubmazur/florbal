@@ -23,6 +23,7 @@ import duelStats from './screens/duelStats.js';
 import { tricksScreen, trickScreen } from './screens/tricks.js';
 import { skillTestsScreen, skillTestScreen } from './screens/skilltests.js';
 import cardsScreen from './screens/cards.js';
+import scoreboardScreen from './screens/scoreboard.js';
 import { matchScreen } from './screens/quick.js';
 import { glossaryScreen } from './screens/glossary.js';
 
@@ -57,6 +58,7 @@ register('skilltest', skillTestScreen);
 register('cards', cardsScreen);
 register('match', matchScreen);
 register('glossary', glossaryScreen);
+register('scoreboard', scoreboardScreen);
 
 installAudioUnlock();
 if (FAST) window.__florbalTest = { simulateUpdate: _simulateUpdate, isBusy }; // jen pro Playwright testy (?fast=1)

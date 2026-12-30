@@ -10,6 +10,8 @@
 | M5 QA a předání | hotovo: QA (Chromium 124, WebKit 76 testů, Lighthouse), nálezy N1–N12 opraveny, licence, návod pro rodiče (`docs/INSTALL.md`), 370 hlášek |
 | M6 Srozumitelnost | 2026-12-09: přepis 46 cviků a triků, Zorro po krocích, slovníček, nákresy zblízka a zezadu (D24), 371 hlášek; oponentura `research/review-3.md`, QA `docs/QA.md` |
 
+Po M5 přibylo počítadlo skóre s odpočtem třetiny (dlaždice „Skóre“ na domovské obrazovce).
+
 ## Zbývá (2026-11-13)
 1. Nasazení: hotovo přes GitHub Pages (19. 11. 2026). Nová verze = `git push` do `main`.
 2. Odpovědi na `docs/QUESTIONS.md` body 7 (písemné svolení k logu) a 8 (hlas při sdílení).

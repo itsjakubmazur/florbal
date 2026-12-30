@@ -161,6 +161,7 @@ Povel: změna 140 ms (zmenšení 0,9 → 1), odpočet: číslo naskočí a zmiz�
 - **Souboje a frajeřinky:** jediný moment = tabule skóre táta : syn (`scoreboard()`, zúžená čísla, dítě jantarově, čára
   palubovky jako rozdělovač). Odpočty a skóre v průběhu zúženě ≥ 72 px, texty v průběhu ≥ 28 px. Meta údaje tichým
   textem, žádné pilulky. Jantarová jen pro hlavní akci, odpočet, rekord a splněný trik.
+- **Skóre (počítadlo):** hřiště na dvě poloviny, domácí `--brand`, hosté `--mantinel`, čísla `--fs-scoreboard`. Gól se počítá už při dotyku.
 - **Moje cesta:** hodnosti jako trasa se spojnicí (skutečná posloupnost), aktuální zastávka v klubové modré.
 - **Výsledek, „Jak se ti to líbilo?“:** tři florbalové míčky s výrazem (`faceSvg`, tokeny míčku), popisek pod každým,
   výběr prstencem v `--brand-hi`. Otázka stojí nad „Domů“: na šířku vedle karty hráče, na výšku pod ní.

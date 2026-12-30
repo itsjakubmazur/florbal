@@ -26,6 +26,7 @@ vykřičníky), proto proběhl plný postup v 9 průchodech přes sdílené toke
 | Testy dovedností | [skilltests.md](skilltests.md) |
 | Album karet a odhalení karty | [cards.md](cards.md) |
 | Zápas | [match.md](match.md) |
+| Skóre (počítadlo) | [scoreboard.md](scoreboard.md) |
 | „Jak se ti to líbilo?“ (obličeje na Výsledku) | [feel.md](feel.md) |
 | Rychlé volby: Reakce, Rozcvička, Protažení | [quick.md](quick.md) |
 

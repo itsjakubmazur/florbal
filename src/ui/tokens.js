@@ -122,6 +122,7 @@ export const SCALE = {
   '--fs-score': 'max(64px, calc(var(--u) * 11))',     // 130 px: tabule skóre
   '--fs-duel-score': 'max(72px, calc(var(--u) * 11))',// 130 px: skóre hráče v souboji
   '--fs-duel-timer': 'max(96px, calc(var(--u) * 16))',// 189 px: odpočet souboje
+  '--fs-scoreboard': 'min(44vh, 36vw)', '--fs-scoreboard-port': 'min(24vh, 60vw)', '--fs-scoreboard-phone': '38vh', '--fs-score-clock': 'max(40px, calc(var(--u) * 5.4))', // 361 px: počítadlo skóre
   // přehrávač (vh, čitelnost ze 3 m); -port = iPad na výšku a telefon
   '--fs-call': 'max(96px, 24vh)',                     // 197 px: písmeno povelu
   '--fs-call-port': 'min(max(84px, 16vh), 26vw)',
@@ -162,6 +163,7 @@ export const SCALE = {
   '--size-drill-card': '96px',
   '--size-face': 'max(96px, calc(var(--u) * 14))',    // 165 px: obličej „Jak se ti to líbilo?“
   '--size-path-step': 'max(72px, calc(var(--u) * 8.4))',
+  '--size-score-rink': '180px', '--size-score-circle': 'min(12vw, 18vh)', // počítadlo skóre
   '--size-tile': 'max(112px, calc(var(--u) * 12))',   // výška dlaždice
   '--size-hero-tile': 'max(112px, calc(var(--u) * 13))',
   '--size-hub-tile': 'max(144px, calc(var(--u) * 17))',
